@@ -1,0 +1,1 @@
+/* Legacy home canvas animation is no longer loaded. */

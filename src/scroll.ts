@@ -1,0 +1,1 @@
+/* Native browser scrolling is used throughout the site. */

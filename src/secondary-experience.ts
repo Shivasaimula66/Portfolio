@@ -1,0 +1,1 @@
+/* Legacy WebGL experience is no longer loaded. */
